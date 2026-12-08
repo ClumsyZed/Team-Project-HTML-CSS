@@ -79,6 +79,12 @@ body {
     padding: 8px;
 }
 
+.over-ons {
+    background-color: #d6eab5;
+    text-align: center;
+    padding: 20px;
+}
+
 footer {
     background-color: #253e24;
     display: flex;
