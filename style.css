@@ -80,22 +80,36 @@ body {
 }
 
 .over-ons {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    background-color: #3b5438;
+    background-color: #3b563d;
     color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    min-height: 20px;
 }
 
 .over-ons div {
-    flex: 1;
+    max-width: 550px;
+    text-align: center;
+}
+
+.over-ons h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.over-ons p {
+    font-size: 15px;
+    line-height: 1.5;
 }
 
 .over-ons img {
-    width: 250px;
-    height: auto;
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
 
