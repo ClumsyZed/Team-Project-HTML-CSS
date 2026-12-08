@@ -154,3 +154,9 @@ footer p,h3 {
 .banner-content p {
     font-size: 24px;
 }
+
+.welkom {
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+}
