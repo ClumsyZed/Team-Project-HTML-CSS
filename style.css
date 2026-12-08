@@ -85,14 +85,6 @@ body {
     padding: 20px;
 }
 
-footer {
-    background-color: #253e24;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    padding: 5px;
-}
 
 footer p,h3 {
     font-family: Arial, sans-serif;
@@ -103,7 +95,7 @@ footer p,h3 {
 .footer {
  
     width: 100%;
-    background-color: #06470f;
+    background-color:  #3b5438;
     color: white;
     padding: 20px;
 
