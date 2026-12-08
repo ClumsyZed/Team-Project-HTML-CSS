@@ -80,9 +80,21 @@ body {
 }
 
 .over-ons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
     background-color: #d6eab5;
-    text-align: center;
-    padding: 20px;
+}
+
+.over-ons div {
+    flex: 1;
+}
+
+.over-ons img {
+    width: 250px;
+    height: auto;
 }
 
 footer {
