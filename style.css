@@ -101,6 +101,29 @@ footer p,h3 {
 
     display: flex;
     justify-content: space-around;
+}
+.banner {
+    background-image: url("resources/resources/pexels-jmark-250716.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
 
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
+    text-align: center;
+}
+
+.banner-content {
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.banner-content h1 {
+    font-size: 55px;
+}
+
+.banner-content p {
+    font-size: 24px;
 }
