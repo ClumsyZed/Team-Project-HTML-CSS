@@ -184,3 +184,61 @@ footer p,h3 {
     display: flex;
     justify-content: space-between;
 }
+
+/* contactpagina */
+
+.contact {
+    background-color: #687b4c;
+    color: white;
+    padding: 30px 10%;
+}
+
+.contact h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.contact-inhoud {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.contact-tekst {
+    width: 50%;
+}
+
+.contact-tekst p {
+    line-height: 1.4;
+}
+
+.contactgegevens {
+    margin-top: 85px;
+}
+
+.contact-formulier {
+    width: 50%;
+}
+
+.contact-formulier form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-formulier textarea {
+    height: 190px;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+    resize: none;
+}
+
+.contact-formulier input {
+    height: 40px;
+    padding: 12px;
+border: none;
+    border-radius: 10px;
+}
