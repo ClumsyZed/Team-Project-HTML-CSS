@@ -52,13 +52,37 @@ body {
     padding: 15px;
 }
 
+.bloemen-grid-assortiment {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+}
+
 .bloemen-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     max-width: 850px;
-    margin: auto;
+    margin: auto; /*to center the grind*/
     padding: 20px;
+}
+
+.assortiment {
+    background-color: #f3f6e5;
+    border-bottom: 40px solid #3b5438;
+}
+
+.vet {
+    /*occupies two column and row */
+    grid-column: span 2; 
+    grid-row: span 2;
+}
+
+.vet img {
+    height: 400px;
 }
 
 .bloem {
