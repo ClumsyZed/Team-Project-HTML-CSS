@@ -242,3 +242,7 @@ footer p,h3 {
 border: none;
     border-radius: 10px;
 }
+
+.contact-formulier button {
+background-color: #e8edb7;
+}
