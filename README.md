@@ -19,8 +19,8 @@ We hebben besproken wat er de vorige les is gedaan en wat er nog moet gedaan wor
 Standup Dag 3
 Wij hebben besproken wat we hebben gedaan vorige les dat was voral veel onderzoek gedaan naar verschilende code die we kunnen gebruiken en artur die de footer heeft gemaakt we hebben besproken wat we nu gaan doen zed gaat de selectie van huidige aanbiedingen maken rychano gaat werken aan de bloemne banner en een vriendelijke begroeting en timo gaat werken aan de over ons veder loopt niemadn tot nu toe nergens tegen aan.
 
-dag 4
-bij deze stand up is er besproken over wat we nog moeten doen dit bevat:bij asortments een photo groter maken, de contacts maken, en de chatbot. we gaan deze les vooral focussen op de website afmaken en dan andere keren de chatbot voor nu lijkt het allemaal wel goed te gaan
+Standup Dag 4
+Bj deze stand up is er besproken over wat we nog moeten doen dit bevat: bij assortiments een photo groter maken, de contacts maken, en de chatbot. We gaan deze les vooral focussen op de website afmaken en dan andere keren de chatbot voor nu lijkt het allemaal wel goed te gaan.
 
-Dag 5
-bij deze stand up hebben we besproken over de afgelopen les waar we de contact page helemaal af hebben gemaakt en de assortiment page de finishing touches hebben gemaakt nu moeten we alleen nog de ai maken voor deze les hebben we ook besloten om een rust lesje te nemen sinds we de ai vooral aan rychano willen overlaten en daar volgende les helemaal af te maken veder zij  er geen bijzonderheden
+Standup Dag 5
+Bij deze stand up hebben we besproken over de afgelopen les waar we de contact page helemaal af hebben gemaakt en de assortiment page de finishing touches hebben gemaakt nu moeten we alleen nog de AI maken voor deze les hebben we ook besloten om een rust lesje te nemen sinds we de AI vooral aan Rychano willen overlaten en daar volgende les helemaal af te maken veder zij  er geen bijzonderheden.
