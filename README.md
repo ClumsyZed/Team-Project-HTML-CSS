@@ -21,3 +21,6 @@ Wij hebben besproken wat we hebben gedaan vorige les dat was voral veel onderzoe
 
 dag 4
 bij deze stand up is er besproken over wat we nog moeten doen dit bevat:bij asortments een photo groter maken, de contacts maken, en de chatbot. we gaan deze les vooral focussen op de website afmaken en dan andere keren de chatbot voor nu lijkt het allemaal wel goed te gaan
+
+Dag 5
+bij deze stand up hebben we besproken over de afgelopen les waar we de contact page helemaal af hebben gemaakt en de assortiment page de finishing touches hebben gemaakt nu moeten we alleen nog de ai maken voor deze les hebben we ook besloten om een rust lesje te nemen sinds we de ai vooral aan rychano willen overlaten en daar volgende les helemaal af te maken veder zij  er geen bijzonderheden
